@@ -5,7 +5,7 @@
   <img alt="Kaby InduTech Hub" src="./kaby-indutech-hub-logo.png" width="380">
 </picture>
 
-### Industry and technology, built in Akure, Ondo State, Nigeria.
+### Industry and technology, built in Nigeria.
 
 [kaby.tech](https://kaby.tech) · [water.kaby.tech](https://water.kaby.tech) · [blog.kaby.tech](https://blog.kaby.tech) · [help@kaby.tech](mailto:help@kaby.tech)
 
@@ -58,22 +58,12 @@ Clean, safe and refreshing drinking water, made in Akure. *"...water for life"*
 - Open Monday to Saturday, 7:00 am to 5:00 pm.
 - Order at [water.kaby.tech](https://water.kaby.tech) or through our sales team.
 
-## What we build
-
-We build and run our own ordering, training and content platforms, so we control cost and data.
-
-- **kaby.tech, blog.kaby.tech and an editorial back office:** three sites on one content system. Courses with search and filters, applications, bookable services, articles with categories, search, RSS, moderated comments and a double opt in newsletter.
-- **water.kaby.tech:** ordering on any phone with prices calculated on the server, wholesale prices for approved retailers, a sales team workspace, a stock ledger with reservations and quality checked batches, and delivery planning with zones, schedules and driver manifests.
-- **Secure by design:** two factor sign in, audit logs, and alerts when money or access changes.
-
-**Our stack:** TypeScript · Next.js · React · Tailwind CSS · PostgreSQL (Neon) with Drizzle ORM · Cloudflare Workers · Vitest and Playwright, including automated accessibility and security tests.
-
 ## Get in touch
 
 - **Email:** [help@kaby.tech](mailto:help@kaby.tech)
-- **Visit:** Block C, Plot 10, Elekinran Agun Layout, Ayetutu Estate, off FUTA Southgate, Akure, Ondo State
+- **Visit:** Ayetutu Estate, off FUTA Southgate, Akure, Ondo State.
 - **Online:** [kaby.tech](https://kaby.tech) · [water.kaby.tech](https://water.kaby.tech) · [blog.kaby.tech](https://blog.kaby.tech)
 
 <div align="center">
-<sub>Kaby InduTech Hub · Industry and technology, built in Akure.</sub>
+<sub>Kaby InduTech Hub · Industry and technology, built in Nigeria.</sub>
 </div>
